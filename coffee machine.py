@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""
-Redesigned Coffee Machine Tkinter app
-- Modern color palette
-- Improved layout, fonts, and styles
-- Same functionality (inventory, orders DB, brew simulation, export, restock)
-
-Save as `coffee_machine_ui_redesign.py` and run with Python 3.8+.
-Optional: put drink images in `images/espresso.png`, `images/cappuccino.png`, `images/latte.png`.
-"""
-
 import os
 import json
 import time
